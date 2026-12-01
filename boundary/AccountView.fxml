@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.bankingsystem.controller.AccountController">
+   <children>
+      <Label layoutX="200.0" layoutY="50.0" prefWidth="400.0" text="My Accounts">
+         <font>
+            <Font name="System Bold" size="26.0" />
+         </font>
+      </Label>
+     <Label layoutX="120.0" layoutY="180.0" text="Customer Name:" />
+<Label fx:id="customerNameLabel" layoutX="300.0" layoutY="180.0" text="Temo Marcus" />
+
+<Label layoutX="120.0" layoutY="220.0" text="Customer ID:" />
+<Label fx:id="customerIDLabel" layoutX="300.0" layoutY="220.0" text="cte2301" />
+      <TableView fx:id="accountsTable" layoutX="100.0" layoutY="330.0" prefHeight="200.0" prefWidth="600.0">
+        <columns>
+          <TableColumn fx:id="accountNumberColumn" prefWidth="160" text="Account Number" />
+          <TableColumn fx:id="accountTypeColumn" prefWidth="130" text="Account Type" />
+            <TableColumn fx:id="branchColumn" prefWidth="140" text="Branch" />
+            <TableColumn fx:id="balanceColumn" prefWidth="170" text="Balance(BWP)" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
